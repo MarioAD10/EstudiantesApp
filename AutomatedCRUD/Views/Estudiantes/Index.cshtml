@@ -1,0 +1,35 @@
+﻿@model IEnumerable<EstudiantesApp.Models.Estudiante>
+@{
+    ViewData["Title"] = "Estudiantes";
+}
+<h2>Lista de Estudiantes</h2>
+<a id="btnCrear" asp-action="Create" class="btn btn-success mb-3">+ Nuevo Estudiante</a>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Matrícula</th>
+            <th>Carrera</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var e in Model)
+        {
+            <tr>
+                <td>@e.Id</td>
+                <td>@e.Nombre</td>
+                <td>@e.Apellido</td>
+                <td>@e.Matricula</td>
+                <td>@e.Carrera</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@e.Id" class="btn btn-warning btn-sm">Editar</a>
+                    <a asp-action="Delete" asp-route-id="@e.Id" class="btn btn-danger btn-sm">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+<a asp-controller="Account" asp-action="Logout" class="btn btn-secondary">Cerrar Sesión</a>

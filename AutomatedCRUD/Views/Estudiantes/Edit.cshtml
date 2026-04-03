@@ -1,0 +1,14 @@
+﻿@model EstudiantesApp.Models.Estudiante
+@{
+    ViewData["Title"] = "Editar Estudiante";
+}
+<h2>Editar Estudiante</h2>
+<form method="post">
+    <input asp-for="Id" type="hidden" />
+    <div class="mb-3"><label>Nombre</label><input asp-for="Nombre" id="Nombre" class="form-control" /></div>
+    <div class="mb-3"><label>Apellido</label><input asp-for="Apellido" id="Apellido" class="form-control" /></div>
+    <div class="mb-3"><label>Matrícula</label><input asp-for="Matricula" id="Matricula" class="form-control" /></div>
+    <div class="mb-3"><label>Carrera</label><input asp-for="Carrera" id="Carrera" class="form-control" /></div>
+    <button id="btnGuardar" type="submit" class="btn btn-primary">Guardar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>

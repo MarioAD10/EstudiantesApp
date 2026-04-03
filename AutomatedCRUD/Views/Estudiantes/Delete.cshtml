@@ -1,0 +1,12 @@
+﻿@model EstudiantesApp.Models.Estudiante
+@{
+    ViewData["Title"] = "Eliminar Estudiante";
+}
+<h2>¿Eliminar este estudiante?</h2>
+<p><strong>Nombre:</strong> @Model.Nombre @Model.Apellido</p>
+<p><strong>Matrícula:</strong> @Model.Matricula</p>
+<p><strong>Carrera:</strong> @Model.Carrera</p>
+<form method="post">
+    <button id="btnConfirmar" type="submit" class="btn btn-danger">Sí, eliminar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>
