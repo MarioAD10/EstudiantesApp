@@ -11,11 +11,10 @@ def test_listar_estudiantes(driver):
     screenshot(driver, "listar_estudiantes")
     assert "table" in driver.page_source
 
-# Prueba negativa — sin sesion debe redirigir al login
+# Prueba negativa 
 def test_listar_sin_sesion(driver):
     driver.get(f"{BASE_URL}/Estudiantes/Index")
     screenshot(driver, "listar_sin_sesion")
-    # redirige al login, verificamos que no estamos en Estudiantes
     assert "Login" in driver.page_source or "/Account/Login" in driver.current_url
 
 # Prueba de límites
