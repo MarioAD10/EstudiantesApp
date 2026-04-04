@@ -5,7 +5,7 @@ namespace EstudiantesApp.Controllers
 {
     public class AccountController : Controller
     {
-        // Usuario hardcodeado simple, sin Identity
+        
         private const string USER = "admin";
         private const string PASS = "admin123";
 
